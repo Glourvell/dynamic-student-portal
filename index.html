@@ -1,11 +1,54 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Student Portal - Home</title>
+  <!-- External stylesheet (Lab 5) -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal style example for Lab 5 precedence comparison -->
+  <style>
+    .demo-note {
+      color: #1d4ed8;
 
-    </head>
-    <body>
-        
-    </body>
+    }
+    .banner-img {
+        width: 100px;
+        height: 100px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Dynamic Student Portal</div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="portal-main">
+    <section class="welcome-panel">
+      <!-- Inline style example for Lab 5 precedence comparison (overrides internal & external) -->
+      <h1 style="color: #0f172a;">Welcome to the Dynamic Student Portal</h1>
+      <p class="demo-note">Access your weekly timetable, register for courses, and view enrolled students.</p>
+      <img src="logo.png" alt="Students collaborating on campus" class="banner-img">
+    </section>
+
+    <aside class="students-panel">
+      <h2 id="student-count-heading">Registered Students (0)</h2>
+      <button type="button" id="show-students-btn">Show Registered Students</button>
+      <p id="student-status" role="status"></p>
+      <ul id="student-list"></ul>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Dynamic Student Portal. All rights reserved.</p>
+  </footer>
+
+  <!-- External JavaScript placed at bottom of body (Lab 7) -->
+  <script src="script.js"></script>
+</body>
 </html>
