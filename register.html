@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="logo.png">
+  <title>Kabarak Student Registration - Dynamic Student Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Kabarak Dynamic Student Portal</div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main class="page-container">
+    <h1>New Student Registration</h1>
+
+    <form id="registration-form" class="reg-form" novalidate>
+      <div class="form-group">
+        <label for="full-name">Full Name:</label>
+        <input type="text" id="full-name" name="fullName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+
+      <div class="form-group">
+        <label for="course">Course of Study:</label>
+        <select id="course" name="course" required>
+          <option value="">-- Select a Course --</option>
+          <option value="Computer Science">Computer Science</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Software Engineering">Software Engineering</option>
+          <option value="Data Science">Data Science</option>
+        </select>
+      </div>
+
+      <fieldset class="form-group">
+        <legend>Gender</legend>
+        <label><input type="radio" name="gender" value="Female" required> Female</label>
+        <label><input type="radio" name="gender" value="Male"> Male</label>
+        <label><input type="radio" name="gender" value="Other"> Other</label>
+      </fieldset>
+
+      <div class="form-group">
+        <label>
+          <input type="checkbox" id="terms" name="terms" required>
+          I agree to the terms and conditions
+        </label>
+      </div>
+
+      <p id="form-feedback" class="form-feedback" role="alert"></p>
+      <button type="submit" class="submit-btn">Submit Registration</button>
+    </form>
+
+    <section class="info-lists">
+      <h2>Admission Requirements</h2>
+      <ul>
+        <li>Completed secondary school or equivalent qualification certificate</li>
+        <li>Valid national ID or passport copy</li>
+        <li>Passport-sized photograph</li>
+        <li>Active personal email address</li>
+      </ul>
+
+      <h2>Registration Steps</h2>
+      <ol>
+        <li>Fill in your personal and course details in the registration form.</li>
+        <li>Accept the portal terms and conditions.</li>
+        <li>Submit the form and verify your details.</li>
+        <li>Check your weekly timetable once enrolled.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Kabarak Dynamic Student Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
